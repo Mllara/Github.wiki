@@ -18,4 +18,4 @@ Quando termina de modificar e precisa subir as alterações:
 
 -Crie um novo commit para os arquivos que irá subir para o repositório: git commit -m "first commit"
 
--Autorize o upload com seu login e senha: git push -u origin master
+-Autorize o upload com seu login e senha: git push -u origin (na branch que vc criou)
