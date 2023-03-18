@@ -8,7 +8,8 @@
 
 -Adicione os arquivos de configuração para preparar o commit: git add .
 
-******************Não precisa :
+******************
+Não precisa :
 -git init, pois já existe uma branch/pasta criada. o comando git init/b cria uma nova branch
 
 -git remote add origin URL-GERADA-PELO-PASSO-2-AQUI porque já foi criada uma branch
