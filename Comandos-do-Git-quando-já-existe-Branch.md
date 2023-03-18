@@ -1,10 +1,10 @@
-Quando cria uma branch no GitHub e quer "pegá-la" pelo terminal:
+**Quando cria uma branch no GitHub e quer "pegá-la" pelo terminal:**
 
 -Para pegar a branch criada no GitHub: git pull origin + nome da branch
 
 -Para "colocar" a branch no terminal vs code: git checkout + nome da branch
 
-Quando termina de modificar e precisa subir as alterações:
+**Quando termina de modificar e precisa subir as alterações:**
 
 -Adicione os arquivos de configuração para preparar o commit: git add .
 
